@@ -1,0 +1,2 @@
+This is a placeholder test model file.
+The application will detect this is not a valid GGUF model and run in demo mode.

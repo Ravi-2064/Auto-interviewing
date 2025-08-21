@@ -1,0 +1,2421 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.14+a129329f1 for .NET Framework
+      Build started 22-07-2025 19:11:30.
+      
+      Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.0.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.0.3\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.0.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.72
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/rverm/Auto-interviewing/build/CMakeFiles/4.0.3/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-22dmc7"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-22dmc7"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-22dmc7'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e8c7b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:31.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-22dmc7\\cmTC_e8c7b.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_e8c7b.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-22dmc7\\Debug\\".
+          Creating directory "cmTC_e8c7b.dir\\Debug\\cmTC_e8c7b.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_e8c7b.dir\\Debug\\cmTC_e8c7b.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_e8c7b.dir\\Debug\\cmTC_e8c7b.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_e8c7b.dir\\Debug\\\\" /Fd"cmTC_e8c7b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_e8c7b.dir\\Debug\\\\" /Fd"cmTC_e8c7b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-22dmc7\\Debug\\cmTC_e8c7b.exe" /INCREMENTAL /ILK:"cmTC_e8c7b.dir\\Debug\\cmTC_e8c7b.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-22dmc7/Debug/cmTC_e8c7b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-22dmc7/Debug/cmTC_e8c7b.lib" /MACHINE:X64  /machine:x64 cmTC_e8c7b.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_e8c7b.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-22dmc7\\Debug\\cmTC_e8c7b.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_e8c7b.dir\\Debug\\cmTC_e8c7b.tlog\\unsuccessfulbuild".
+          Touching "cmTC_e8c7b.dir\\Debug\\cmTC_e8c7b.tlog\\cmTC_e8c7b.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-22dmc7\\cmTC_e8c7b.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.83
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:270 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35213.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.14+a129329f1 for .NET Framework
+      Build started 22-07-2025 19:11:32.
+      
+      Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.0.3\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.0.3\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.0.3\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.74
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/rverm/Auto-interviewing/build/CMakeFiles/4.0.3/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-edv8xt"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-edv8xt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-edv8xt'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_86e1f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:33.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-edv8xt\\cmTC_86e1f.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_86e1f.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-edv8xt\\Debug\\".
+          Creating directory "cmTC_86e1f.dir\\Debug\\cmTC_86e1f.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_86e1f.dir\\Debug\\cmTC_86e1f.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_86e1f.dir\\Debug\\cmTC_86e1f.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_86e1f.dir\\Debug\\\\" /Fd"cmTC_86e1f.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_86e1f.dir\\Debug\\\\" /Fd"cmTC_86e1f.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.0\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-edv8xt\\Debug\\cmTC_86e1f.exe" /INCREMENTAL /ILK:"cmTC_86e1f.dir\\Debug\\cmTC_86e1f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-edv8xt/Debug/cmTC_86e1f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-edv8xt/Debug/cmTC_86e1f.lib" /MACHINE:X64  /machine:x64 cmTC_86e1f.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_86e1f.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-edv8xt\\Debug\\cmTC_86e1f.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_86e1f.dir\\Debug\\cmTC_86e1f.tlog\\unsuccessfulbuild".
+          Touching "cmTC_86e1f.dir\\Debug\\cmTC_86e1f.tlog\\cmTC_86e1f.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-edv8xt\\cmTC_86e1f.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.79
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:270 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35213.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindThreads.cmake:97 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "llama.cpp/ggml/CMakeLists.txt:231 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-wz1pyg"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-wz1pyg"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-wz1pyg'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f3f9d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:35.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\cmTC_f3f9d.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_f3f9d.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\Debug\\".
+          Creating directory "cmTC_f3f9d.dir\\Debug\\cmTC_f3f9d.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_f3f9d.dir\\Debug\\cmTC_f3f9d.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_f3f9d.dir\\Debug\\cmTC_f3f9d.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_f3f9d.dir\\Debug\\\\" /Fd"cmTC_f3f9d.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_f3f9d.dir\\Debug\\\\" /Fd"cmTC_f3f9d.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\src.c"
+          src.c
+        C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\src.c(1,1): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\cmTC_f3f9d.vcxproj]
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\cmTC_f3f9d.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\cmTC_f3f9d.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\src.c(1,1): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wz1pyg\\cmTC_f3f9d.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.47
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckLibraryExists.cmake:112 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindThreads.cmake:112 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "llama.cpp/ggml/CMakeLists.txt:231 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-d1au6b"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-d1au6b"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-d1au6b'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c2b88.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:36.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\cmTC_c2b88.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_c2b88.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\Debug\\".
+          Creating directory "cmTC_c2b88.dir\\Debug\\cmTC_c2b88.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_c2b88.dir\\Debug\\cmTC_c2b88.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_c2b88.dir\\Debug\\cmTC_c2b88.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_c2b88.dir\\Debug\\\\" /Fd"cmTC_c2b88.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_c2b88.dir\\Debug\\\\" /Fd"cmTC_c2b88.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\Debug\\cmTC_c2b88.exe" /INCREMENTAL /ILK:"cmTC_c2b88.dir\\Debug\\cmTC_c2b88.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-d1au6b/Debug/cmTC_c2b88.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-d1au6b/Debug/cmTC_c2b88.lib" /MACHINE:X64  /machine:x64 cmTC_c2b88.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\cmTC_c2b88.vcxproj]
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\cmTC_c2b88.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\cmTC_c2b88.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d1au6b\\cmTC_c2b88.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.65
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckLibraryExists.cmake:112 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindThreads.cmake:112 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "llama.cpp/ggml/CMakeLists.txt:231 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-95ftzo"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-95ftzo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-95ftzo'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4f9fc.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:37.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\cmTC_4f9fc.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_4f9fc.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\Debug\\".
+          Creating directory "cmTC_4f9fc.dir\\Debug\\cmTC_4f9fc.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_4f9fc.dir\\Debug\\cmTC_4f9fc.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_4f9fc.dir\\Debug\\cmTC_4f9fc.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_4f9fc.dir\\Debug\\\\" /Fd"cmTC_4f9fc.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_4f9fc.dir\\Debug\\\\" /Fd"cmTC_4f9fc.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\Debug\\cmTC_4f9fc.exe" /INCREMENTAL /ILK:"cmTC_4f9fc.dir\\Debug\\cmTC_4f9fc.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-95ftzo/Debug/cmTC_4f9fc.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-95ftzo/Debug/cmTC_4f9fc.lib" /MACHINE:X64  /machine:x64 cmTC_4f9fc.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\cmTC_4f9fc.vcxproj]
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\cmTC_4f9fc.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\cmTC_4f9fc.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-95ftzo\\cmTC_4f9fc.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.67
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindOpenMP.cmake:250 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindOpenMP.cmake:557 (_OPENMP_GET_FLAGS)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:71 (find_package)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-egzwuc"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-egzwuc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_openmp"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-egzwuc'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a3f6b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:39.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egzwuc\\cmTC_a3f6b.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_a3f6b.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egzwuc\\Debug\\".
+          Creating directory "cmTC_a3f6b.dir\\Debug\\cmTC_a3f6b.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_a3f6b.dir\\Debug\\cmTC_a3f6b.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_a3f6b.dir\\Debug\\cmTC_a3f6b.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /openmp /std:c11 /Fo"cmTC_a3f6b.dir\\Debug\\\\" /Fd"cmTC_a3f6b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egzwuc\\OpenMPTryFlag.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /openmp /std:c11 /Fo"cmTC_a3f6b.dir\\Debug\\\\" /Fd"cmTC_a3f6b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egzwuc\\OpenMPTryFlag.c"
+          OpenMPTryFlag.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egzwuc\\Debug\\cmTC_a3f6b.exe" /INCREMENTAL /ILK:"cmTC_a3f6b.dir\\Debug\\cmTC_a3f6b.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-egzwuc/Debug/cmTC_a3f6b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-egzwuc/Debug/cmTC_a3f6b.lib" /MACHINE:X64  /machine:x64 cmTC_a3f6b.dir\\Debug\\OpenMPTryFlag.obj
+          cmTC_a3f6b.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egzwuc\\Debug\\cmTC_a3f6b.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_a3f6b.dir\\Debug\\cmTC_a3f6b.tlog\\unsuccessfulbuild".
+          Touching "cmTC_a3f6b.dir\\Debug\\cmTC_a3f6b.tlog\\cmTC_a3f6b.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-egzwuc\\cmTC_a3f6b.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.97
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindOpenMP.cmake:250 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindOpenMP.cmake:557 (_OPENMP_GET_FLAGS)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:71 (find_package)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-z9ynwx"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-z9ynwx"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_openmp"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-z9ynwx'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e5509.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:41.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z9ynwx\\cmTC_e5509.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_e5509.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z9ynwx\\Debug\\".
+          Creating directory "cmTC_e5509.dir\\Debug\\cmTC_e5509.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_e5509.dir\\Debug\\cmTC_e5509.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_e5509.dir\\Debug\\cmTC_e5509.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /openmp /std:c++17 /Fo"cmTC_e5509.dir\\Debug\\\\" /Fd"cmTC_e5509.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z9ynwx\\OpenMPTryFlag.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /openmp /std:c++17 /Fo"cmTC_e5509.dir\\Debug\\\\" /Fd"cmTC_e5509.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z9ynwx\\OpenMPTryFlag.cpp"
+          OpenMPTryFlag.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z9ynwx\\Debug\\cmTC_e5509.exe" /INCREMENTAL /ILK:"cmTC_e5509.dir\\Debug\\cmTC_e5509.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-z9ynwx/Debug/cmTC_e5509.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-z9ynwx/Debug/cmTC_e5509.lib" /MACHINE:X64  /machine:x64 cmTC_e5509.dir\\Debug\\OpenMPTryFlag.obj
+          cmTC_e5509.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z9ynwx\\Debug\\cmTC_e5509.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_e5509.dir\\Debug\\cmTC_e5509.tlog\\unsuccessfulbuild".
+          Touching "cmTC_e5509.dir\\Debug\\cmTC_e5509.tlog\\cmTC_e5509.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z9ynwx\\cmTC_e5509.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.87
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindOpenMP.cmake:491 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindOpenMP.cmake:631 (_OPENMP_GET_SPEC_DATE)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:71 (find_package)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    description: "Detecting C OpenMP version"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-86iimb"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-86iimb"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "OpenMP_SPECTEST_C_"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-86iimb'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_7bddf.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:42.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-86iimb\\cmTC_7bddf.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_7bddf.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-86iimb\\Debug\\".
+          Creating directory "cmTC_7bddf.dir\\Debug\\cmTC_7bddf.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_7bddf.dir\\Debug\\cmTC_7bddf.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_7bddf.dir\\Debug\\cmTC_7bddf.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /openmp /std:c11 /Fo"cmTC_7bddf.dir\\Debug\\\\" /Fd"cmTC_7bddf.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-86iimb\\OpenMPCheckVersion.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /openmp /std:c11 /Fo"cmTC_7bddf.dir\\Debug\\\\" /Fd"cmTC_7bddf.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-86iimb\\OpenMPCheckVersion.c"
+          OpenMPCheckVersion.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-86iimb\\Debug\\cmTC_7bddf.exe" /INCREMENTAL /ILK:"cmTC_7bddf.dir\\Debug\\cmTC_7bddf.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-86iimb/Debug/cmTC_7bddf.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-86iimb/Debug/cmTC_7bddf.lib" /MACHINE:X64  /machine:x64 cmTC_7bddf.dir\\Debug\\OpenMPCheckVersion.obj
+          cmTC_7bddf.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-86iimb\\Debug\\cmTC_7bddf.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_7bddf.dir\\Debug\\cmTC_7bddf.tlog\\unsuccessfulbuild".
+          Touching "cmTC_7bddf.dir\\Debug\\cmTC_7bddf.tlog\\cmTC_7bddf.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-86iimb\\cmTC_7bddf.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.93
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindOpenMP.cmake:491 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/FindOpenMP.cmake:631 (_OPENMP_GET_SPEC_DATE)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:71 (find_package)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    description: "Detecting CXX OpenMP version"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-8gx7xo"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-8gx7xo"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "OpenMP_SPECTEST_CXX_"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-8gx7xo'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_220d2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:44.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8gx7xo\\cmTC_220d2.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_220d2.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8gx7xo\\Debug\\".
+          Creating directory "cmTC_220d2.dir\\Debug\\cmTC_220d2.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_220d2.dir\\Debug\\cmTC_220d2.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_220d2.dir\\Debug\\cmTC_220d2.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /openmp /std:c++17 /Fo"cmTC_220d2.dir\\Debug\\\\" /Fd"cmTC_220d2.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8gx7xo\\OpenMPCheckVersion.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /openmp /std:c++17 /Fo"cmTC_220d2.dir\\Debug\\\\" /Fd"cmTC_220d2.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8gx7xo\\OpenMPCheckVersion.cpp"
+          OpenMPCheckVersion.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8gx7xo\\Debug\\cmTC_220d2.exe" /INCREMENTAL /ILK:"cmTC_220d2.dir\\Debug\\cmTC_220d2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-8gx7xo/Debug/cmTC_220d2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-8gx7xo/Debug/cmTC_220d2.lib" /MACHINE:X64  /machine:x64 cmTC_220d2.dir\\Debug\\OpenMPCheckVersion.obj
+          cmTC_220d2.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8gx7xo\\Debug\\cmTC_220d2.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_220d2.dir\\Debug\\cmTC_220d2.tlog\\unsuccessfulbuild".
+          Touching "cmTC_220d2.dir\\Debug\\cmTC_220d2.tlog\\cmTC_220d2.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-8gx7xo\\cmTC_220d2.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.86
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceRuns.cmake:95 (try_run)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCSourceRuns.cmake:52 (cmake_check_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:61 (check_c_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:80 (check_sse)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:240 (include)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    checks:
+      - "Performing Test HAS_AVX_1"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-45nait"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-45nait"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "HAS_AVX_1_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-45nait'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_fda90.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:45.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-45nait\\cmTC_fda90.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_fda90.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-45nait\\Debug\\".
+          Creating directory "cmTC_fda90.dir\\Debug\\cmTC_fda90.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_fda90.dir\\Debug\\cmTC_fda90.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_fda90.dir\\Debug\\cmTC_fda90.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_AVX_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_fda90.dir\\Debug\\\\" /Fd"cmTC_fda90.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-45nait\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_AVX_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_fda90.dir\\Debug\\\\" /Fd"cmTC_fda90.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-45nait\\src.c"
+          src.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-45nait\\Debug\\cmTC_fda90.exe" /INCREMENTAL /ILK:"cmTC_fda90.dir\\Debug\\cmTC_fda90.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-45nait/Debug/cmTC_fda90.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-45nait/Debug/cmTC_fda90.lib" /MACHINE:X64  /machine:x64 cmTC_fda90.dir\\Debug\\src.obj
+          cmTC_fda90.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-45nait\\Debug\\cmTC_fda90.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_fda90.dir\\Debug\\cmTC_fda90.tlog\\unsuccessfulbuild".
+          Touching "cmTC_fda90.dir\\Debug\\cmTC_fda90.tlog\\cmTC_fda90.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-45nait\\cmTC_fda90.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.87
+        
+      exitCode: 0
+    runResult:
+      variable: "HAS_AVX_1_EXITCODE"
+      cached: true
+      stdout: |
+      stderr: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceRuns.cmake:95 (try_run)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCSourceRuns.cmake:52 (cmake_check_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:61 (check_c_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:87 (check_sse)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:240 (include)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    checks:
+      - "Performing Test HAS_AVX2_1"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-6t6qv1"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-6t6qv1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "HAS_AVX2_1_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-6t6qv1'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_33eaa.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:46.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6t6qv1\\cmTC_33eaa.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_33eaa.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6t6qv1\\Debug\\".
+          Creating directory "cmTC_33eaa.dir\\Debug\\cmTC_33eaa.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_33eaa.dir\\Debug\\cmTC_33eaa.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_33eaa.dir\\Debug\\cmTC_33eaa.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_AVX2_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_33eaa.dir\\Debug\\\\" /Fd"cmTC_33eaa.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6t6qv1\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_AVX2_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_33eaa.dir\\Debug\\\\" /Fd"cmTC_33eaa.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6t6qv1\\src.c"
+          src.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6t6qv1\\Debug\\cmTC_33eaa.exe" /INCREMENTAL /ILK:"cmTC_33eaa.dir\\Debug\\cmTC_33eaa.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-6t6qv1/Debug/cmTC_33eaa.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-6t6qv1/Debug/cmTC_33eaa.lib" /MACHINE:X64  /machine:x64 cmTC_33eaa.dir\\Debug\\src.obj
+          cmTC_33eaa.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6t6qv1\\Debug\\cmTC_33eaa.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_33eaa.dir\\Debug\\cmTC_33eaa.tlog\\unsuccessfulbuild".
+          Touching "cmTC_33eaa.dir\\Debug\\cmTC_33eaa.tlog\\cmTC_33eaa.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-6t6qv1\\cmTC_33eaa.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.84
+        
+      exitCode: 0
+    runResult:
+      variable: "HAS_AVX2_1_EXITCODE"
+      cached: true
+      stdout: |
+      stderr: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceRuns.cmake:95 (try_run)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCSourceRuns.cmake:52 (cmake_check_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:61 (check_c_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:88 (check_sse)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:240 (include)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    checks:
+      - "Performing Test HAS_FMA_1"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-5qwu77"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-5qwu77"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "HAS_FMA_1_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-5qwu77'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_5992b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:47.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5qwu77\\cmTC_5992b.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_5992b.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5qwu77\\Debug\\".
+          Creating directory "cmTC_5992b.dir\\Debug\\cmTC_5992b.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_5992b.dir\\Debug\\cmTC_5992b.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_5992b.dir\\Debug\\cmTC_5992b.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_FMA_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_5992b.dir\\Debug\\\\" /Fd"cmTC_5992b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5qwu77\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_FMA_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_5992b.dir\\Debug\\\\" /Fd"cmTC_5992b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5qwu77\\src.c"
+          src.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5qwu77\\Debug\\cmTC_5992b.exe" /INCREMENTAL /ILK:"cmTC_5992b.dir\\Debug\\cmTC_5992b.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-5qwu77/Debug/cmTC_5992b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-5qwu77/Debug/cmTC_5992b.lib" /MACHINE:X64  /machine:x64 cmTC_5992b.dir\\Debug\\src.obj
+          cmTC_5992b.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5qwu77\\Debug\\cmTC_5992b.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_5992b.dir\\Debug\\cmTC_5992b.tlog\\unsuccessfulbuild".
+          Touching "cmTC_5992b.dir\\Debug\\cmTC_5992b.tlog\\cmTC_5992b.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5qwu77\\cmTC_5992b.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.85
+        
+      exitCode: 0
+    runResult:
+      variable: "HAS_FMA_1_EXITCODE"
+      cached: true
+      stdout: |
+      stderr: |
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceRuns.cmake:95 (try_run)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCSourceRuns.cmake:52 (cmake_check_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:61 (check_c_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:95 (check_sse)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:240 (include)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    checks:
+      - "Performing Test HAS_AVX512_1"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-92g5cs"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-92g5cs"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "HAS_AVX512_1_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-92g5cs'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_bd932.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:49.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92g5cs\\cmTC_bd932.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_bd932.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92g5cs\\Debug\\".
+          Creating directory "cmTC_bd932.dir\\Debug\\cmTC_bd932.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_bd932.dir\\Debug\\cmTC_bd932.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_bd932.dir\\Debug\\cmTC_bd932.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_AVX512_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_bd932.dir\\Debug\\\\" /Fd"cmTC_bd932.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92g5cs\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_AVX512_1 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_bd932.dir\\Debug\\\\" /Fd"cmTC_bd932.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92g5cs\\src.c"
+          src.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92g5cs\\Debug\\cmTC_bd932.exe" /INCREMENTAL /ILK:"cmTC_bd932.dir\\Debug\\cmTC_bd932.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-92g5cs/Debug/cmTC_bd932.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-92g5cs/Debug/cmTC_bd932.lib" /MACHINE:X64  /machine:x64 cmTC_bd932.dir\\Debug\\src.obj
+          cmTC_bd932.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92g5cs\\Debug\\cmTC_bd932.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_bd932.dir\\Debug\\cmTC_bd932.tlog\\unsuccessfulbuild".
+          Touching "cmTC_bd932.dir\\Debug\\cmTC_bd932.tlog\\cmTC_bd932.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-92g5cs\\cmTC_bd932.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.88
+        
+      exitCode: 0
+    runResult:
+      variable: "HAS_AVX512_1_EXITCODE"
+      cached: true
+      stdout: |
+      stderr: |
+        Illegal instruction
+      exitCode: "FAILED_TO_RUN"
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceRuns.cmake:95 (try_run)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCSourceRuns.cmake:52 (cmake_check_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:61 (check_c_source_runs)"
+      - "llama.cpp/ggml/src/ggml-cpu/cmake/FindSIMD.cmake:95 (check_sse)"
+      - "llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt:240 (include)"
+      - "llama.cpp/ggml/src/CMakeLists.txt:361 (ggml_add_cpu_backend_variant_impl)"
+    checks:
+      - "Performing Test HAS_AVX512_2"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-ufnkfa"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-ufnkfa"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/rverm/Auto-interviewing/llama.cpp/cmake/"
+    buildResult:
+      variable: "HAS_AVX512_2_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-ufnkfa'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_6f0c4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:50.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ufnkfa\\cmTC_6f0c4.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_6f0c4.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ufnkfa\\Debug\\".
+          Creating directory "cmTC_6f0c4.dir\\Debug\\cmTC_6f0c4.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_6f0c4.dir\\Debug\\cmTC_6f0c4.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_6f0c4.dir\\Debug\\cmTC_6f0c4.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_AVX512_2 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /arch:AVX512 /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_6f0c4.dir\\Debug\\\\" /Fd"cmTC_6f0c4.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ufnkfa\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_AVX512_2 /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /arch:AVX512 /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c11 /Fo"cmTC_6f0c4.dir\\Debug\\\\" /Fd"cmTC_6f0c4.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ufnkfa\\src.c"
+          src.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ufnkfa\\Debug\\cmTC_6f0c4.exe" /INCREMENTAL /ILK:"cmTC_6f0c4.dir\\Debug\\cmTC_6f0c4.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-ufnkfa/Debug/cmTC_6f0c4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-ufnkfa/Debug/cmTC_6f0c4.lib" /MACHINE:X64  /machine:x64 cmTC_6f0c4.dir\\Debug\\src.obj
+          cmTC_6f0c4.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ufnkfa\\Debug\\cmTC_6f0c4.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_6f0c4.dir\\Debug\\cmTC_6f0c4.tlog\\unsuccessfulbuild".
+          Touching "cmTC_6f0c4.dir\\Debug\\cmTC_6f0c4.tlog\\cmTC_6f0c4.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ufnkfa\\cmTC_6f0c4.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.93
+        
+      exitCode: 0
+    runResult:
+      variable: "HAS_AVX512_2_EXITCODE"
+      cached: true
+      stdout: |
+      stderr: |
+        Illegal instruction
+      exitCode: "FAILED_TO_RUN"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CheckCXXSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6/FindWrapAtomic.cmake:36 (check_cxx_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeFindDependencyMacro.cmake:78 (find_package)"
+      - "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
+      - "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake:35 (_qt_internal_find_third_party_dependencies)"
+      - "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake:45 (include)"
+      - "C:/Program Files/CMake/share/cmake-4.0/Modules/CMakeFindDependencyMacro.cmake:78 (find_package)"
+      - "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:137 (find_dependency)"
+      - "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake:45 (_qt_internal_find_qt_dependencies)"
+      - "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake:43 (include)"
+      - "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6/Qt6Config.cmake:218 (find_package)"
+      - "CMakeLists.txt:12 (find_package)"
+    checks:
+      - "Performing Test HAVE_STDATOMIC"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-tidsll"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-tidsll"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6;C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;C:/Qt/6.9.1/msvc2022_64/lib/cmake/Qt6/3rdparty/kwin"
+    buildResult:
+      variable: "HAVE_STDATOMIC"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-tidsll'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_cf09d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 22-07-2025 19:11:52.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tidsll\\cmTC_cf09d.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_cf09d.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tidsll\\Debug\\".
+          Creating directory "cmTC_cf09d.dir\\Debug\\cmTC_cf09d.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_cf09d.dir\\Debug\\cmTC_cf09d.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_cf09d.dir\\Debug\\cmTC_cf09d.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAVE_STDATOMIC /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /std:c++17 /Fo"cmTC_cf09d.dir\\Debug\\\\" /Fd"cmTC_cf09d.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tidsll\\src.cxx"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAVE_STDATOMIC /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /std:c++17 /Fo"cmTC_cf09d.dir\\Debug\\\\" /Fd"cmTC_cf09d.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tidsll\\src.cxx"
+          src.cxx
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tidsll\\Debug\\cmTC_cf09d.exe" /INCREMENTAL /ILK:"cmTC_cf09d.dir\\Debug\\cmTC_cf09d.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-tidsll/Debug/cmTC_cf09d.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-tidsll/Debug/cmTC_cf09d.lib" /MACHINE:X64  /machine:x64 cmTC_cf09d.dir\\Debug\\src.obj
+          cmTC_cf09d.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tidsll\\Debug\\cmTC_cf09d.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_cf09d.dir\\Debug\\cmTC_cf09d.tlog\\unsuccessfulbuild".
+          Touching "cmTC_cf09d.dir\\Debug\\cmTC_cf09d.tlog\\cmTC_cf09d.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tidsll\\cmTC_cf09d.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.11
+        
+      exitCode: 0
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:8 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Qt/6.9.1/msvc2022_64"
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\ARM64"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v10.0A\\bin\\NETFX 4.8 Tools\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\FSharp\\Tools"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Team Tools\\DiagnosticsHub\\Collector"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\WINDOWS\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\windows\\system32"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\130\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\DTS\\Binn\\"
+        - "C:\\Program Files\\HP\\HP One Agent"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Java\\jdk-17\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Ampps\\php"
+        - "C:\\ProgramData\\ComposerSetup\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Qt\\6.9.1\\mingw_64\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Python312\\"
+        - "C:\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\YourUsername\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\MongoDB\\Server\\7.0\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\mongosh\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\JetBrains\\IntelliJ IDEA 2025.1.1.1\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Python\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\node_modules\\npm\\bin"
+        - "C:\\Users\\rverm\\.lmstudio\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Composer\\vendor\\bin"
+        - "C:\\Users\\rverm\\.dotnet\\tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Windsurf\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\Llvm\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/AutoInterviewingApp"
+      ENV{INCLUDE}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\include"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\ATLMFC\\include"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Auxiliary\\VS\\include"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\NETFXSDK\\4.8\\include\\um"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: /DWIN32;/D_WINDOWS;/GR;/EHsc
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.14+a129329f1 for .NET Framework
+      Build started 21-08-2025 05:25:28.
+      
+      Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:02.69
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/rverm/Auto-interviewing/build/CMakeFiles/4.1.0/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:8 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/Tools/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/130/Tools/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/130/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/130/DTS/Binn/"
+      - "C:/Program Files/HP/HP One Agent/"
+      - "C:/Program Files/MinGW/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Windows/"
+      - "C:/Program Files/Java/jdk-17/bin/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/build-tools/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/qemu/windows-x86_64/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platforms/"
+      - "C:/Program Files/Java/jdk-17/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/apache-maven-3.8.8/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Ampps/php/"
+      - "C:/ProgramData/ComposerSetup/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Qt/6.9.1/mingw_64/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/rverm/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Python312/"
+      - "C:/Python312/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/rverm/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/YourUsername/AppData/Roaming/npm/"
+      - "C:/Program Files/MongoDB/Server/7.0/bin/"
+      - "C:/Users/rverm/AppData/Local/Programs/mongosh/"
+      - "C:/Users/rverm/AppData/Local/JetBrains/IntelliJ IDEA 2025.1.1.1/bin/"
+      - "C:/Users/rverm/AppData/Roaming/Python/Python312/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/rverm/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Program Files/nodejs/node_modules/npm/bin/"
+      - "C:/Users/rverm/.lmstudio/bin/"
+      - "C:/Users/rverm/AppData/Roaming/npm/"
+      - "C:/Users/rverm/AppData/Roaming/Composer/vendor/bin/"
+      - "C:/Users/rverm/.dotnet/tools/"
+      - "C:/Users/rverm/AppData/Local/Programs/Ollama/"
+      - "C:/Users/rverm/AppData/Local/Programs/Windsurf/bin/"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/Llvm/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Qt/6.9.1/msvc2022_64"
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\ARM64"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v10.0A\\bin\\NETFX 4.8 Tools\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\FSharp\\Tools"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Team Tools\\DiagnosticsHub\\Collector"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\WINDOWS\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\windows\\system32"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\130\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\DTS\\Binn\\"
+        - "C:\\Program Files\\HP\\HP One Agent"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Java\\jdk-17\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Ampps\\php"
+        - "C:\\ProgramData\\ComposerSetup\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Qt\\6.9.1\\mingw_64\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Python312\\"
+        - "C:\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\YourUsername\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\MongoDB\\Server\\7.0\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\mongosh\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\JetBrains\\IntelliJ IDEA 2025.1.1.1\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Python\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\node_modules\\npm\\bin"
+        - "C:\\Users\\rverm\\.lmstudio\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Composer\\vendor\\bin"
+        - "C:\\Users\\rverm\\.dotnet\\tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Windsurf\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\Llvm\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/AutoInterviewingApp"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:8 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/Tools/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/130/Tools/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/130/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/130/DTS/Binn/"
+      - "C:/Program Files/HP/HP One Agent/"
+      - "C:/Program Files/MinGW/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Windows/"
+      - "C:/Program Files/Java/jdk-17/bin/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/build-tools/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/qemu/windows-x86_64/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platforms/"
+      - "C:/Program Files/Java/jdk-17/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/apache-maven-3.8.8/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Ampps/php/"
+      - "C:/ProgramData/ComposerSetup/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Qt/6.9.1/mingw_64/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/rverm/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Python312/"
+      - "C:/Python312/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/rverm/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/YourUsername/AppData/Roaming/npm/"
+      - "C:/Program Files/MongoDB/Server/7.0/bin/"
+      - "C:/Users/rverm/AppData/Local/Programs/mongosh/"
+      - "C:/Users/rverm/AppData/Local/JetBrains/IntelliJ IDEA 2025.1.1.1/bin/"
+      - "C:/Users/rverm/AppData/Roaming/Python/Python312/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/rverm/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Program Files/nodejs/node_modules/npm/bin/"
+      - "C:/Users/rverm/.lmstudio/bin/"
+      - "C:/Users/rverm/AppData/Roaming/npm/"
+      - "C:/Users/rverm/AppData/Roaming/Composer/vendor/bin/"
+      - "C:/Users/rverm/.dotnet/tools/"
+      - "C:/Users/rverm/AppData/Local/Programs/Ollama/"
+      - "C:/Users/rverm/AppData/Local/Programs/Windsurf/bin/"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/Llvm/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/lld-link"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link.com"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link.exe"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/Tools/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/Tools/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/Tools/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/130/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/130/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/130/Tools/Binn/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/130/Tools/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/130/Tools/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/130/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/130/DTS/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/130/DTS/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/130/DTS/Binn/lld-link"
+      - "C:/Program Files/HP/HP One Agent/lld-link.com"
+      - "C:/Program Files/HP/HP One Agent/lld-link.exe"
+      - "C:/Program Files/HP/HP One Agent/lld-link"
+      - "C:/Program Files/MinGW/bin/lld-link.com"
+      - "C:/Program Files/MinGW/bin/lld-link.exe"
+      - "C:/Program Files/MinGW/bin/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Program Files/Java/jdk-17/bin/lld-link.com"
+      - "C:/Program Files/Java/jdk-17/bin/lld-link.exe"
+      - "C:/Program Files/Java/jdk-17/bin/lld-link"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/build-tools/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/build-tools/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/build-tools/lld-link"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/lld-link"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/lld-link"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/qemu/windows-x86_64/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/qemu/windows-x86_64/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/qemu/windows-x86_64/lld-link"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platforms/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platforms/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platforms/lld-link"
+      - "C:/Program Files/Java/jdk-17/lld-link.com"
+      - "C:/Program Files/Java/jdk-17/lld-link.exe"
+      - "C:/Program Files/Java/jdk-17/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/apache-maven-3.8.8/bin/lld-link.com"
+      - "C:/Program Files/apache-maven-3.8.8/bin/lld-link.exe"
+      - "C:/Program Files/apache-maven-3.8.8/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/Ampps/php/lld-link.com"
+      - "C:/Program Files/Ampps/php/lld-link.exe"
+      - "C:/Program Files/Ampps/php/lld-link"
+      - "C:/ProgramData/ComposerSetup/bin/lld-link.com"
+      - "C:/ProgramData/ComposerSetup/bin/lld-link.exe"
+      - "C:/ProgramData/ComposerSetup/bin/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/PowerShell/7/lld-link.com"
+      - "C:/Program Files/PowerShell/7/lld-link.exe"
+      - "C:/Program Files/PowerShell/7/lld-link"
+      - "C:/Qt/6.9.1/mingw_64/bin/lld-link.com"
+      - "C:/Qt/6.9.1/mingw_64/bin/lld-link.exe"
+      - "C:/Qt/6.9.1/mingw_64/bin/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/rverm/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Python312/lld-link.com"
+      - "C:/Python312/lld-link.exe"
+      - "C:/Python312/lld-link"
+      - "C:/Python312/Scripts/lld-link.com"
+      - "C:/Python312/Scripts/lld-link.exe"
+      - "C:/Python312/Scripts/lld-link"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/rverm/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/YourUsername/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/YourUsername/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/YourUsername/AppData/Roaming/npm/lld-link"
+      - "C:/Program Files/MongoDB/Server/7.0/bin/lld-link.com"
+      - "C:/Program Files/MongoDB/Server/7.0/bin/lld-link.exe"
+      - "C:/Program Files/MongoDB/Server/7.0/bin/lld-link"
+      - "C:/Users/rverm/AppData/Local/Programs/mongosh/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Programs/mongosh/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Programs/mongosh/lld-link"
+      - "C:/Users/rverm/AppData/Local/JetBrains/IntelliJ IDEA 2025.1.1.1/bin/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/JetBrains/IntelliJ IDEA 2025.1.1.1/bin/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/JetBrains/IntelliJ IDEA 2025.1.1.1/bin/lld-link"
+      - "C:/Users/rverm/AppData/Roaming/Python/Python312/Scripts/lld-link.com"
+      - "C:/Users/rverm/AppData/Roaming/Python/Python312/Scripts/lld-link.exe"
+      - "C:/Users/rverm/AppData/Roaming/Python/Python312/Scripts/lld-link"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platform-tools/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platform-tools/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platform-tools/lld-link"
+      - "C:/Users/rverm/AppData/Local/Programs/cursor/resources/app/bin/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Programs/cursor/resources/app/bin/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Programs/cursor/resources/app/bin/lld-link"
+      - "C:/Program Files/nodejs/node_modules/npm/bin/lld-link.com"
+      - "C:/Program Files/nodejs/node_modules/npm/bin/lld-link.exe"
+      - "C:/Program Files/nodejs/node_modules/npm/bin/lld-link"
+      - "C:/Users/rverm/.lmstudio/bin/lld-link.com"
+      - "C:/Users/rverm/.lmstudio/bin/lld-link.exe"
+      - "C:/Users/rverm/.lmstudio/bin/lld-link"
+      - "C:/Users/rverm/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/rverm/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/rverm/AppData/Roaming/npm/lld-link"
+      - "C:/Users/rverm/AppData/Roaming/Composer/vendor/bin/lld-link.com"
+      - "C:/Users/rverm/AppData/Roaming/Composer/vendor/bin/lld-link.exe"
+      - "C:/Users/rverm/AppData/Roaming/Composer/vendor/bin/lld-link"
+      - "C:/Users/rverm/.dotnet/tools/lld-link.com"
+      - "C:/Users/rverm/.dotnet/tools/lld-link.exe"
+      - "C:/Users/rverm/.dotnet/tools/lld-link"
+      - "C:/Users/rverm/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Programs/Ollama/lld-link"
+      - "C:/Users/rverm/AppData/Local/Programs/Windsurf/bin/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Programs/Windsurf/bin/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Programs/Windsurf/bin/lld-link"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/Llvm/bin/lld-link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/Llvm/bin/lld-link.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Qt/6.9.1/msvc2022_64"
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\ARM64"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v10.0A\\bin\\NETFX 4.8 Tools\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\FSharp\\Tools"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Team Tools\\DiagnosticsHub\\Collector"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\WINDOWS\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\windows\\system32"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\130\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\DTS\\Binn\\"
+        - "C:\\Program Files\\HP\\HP One Agent"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Java\\jdk-17\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Ampps\\php"
+        - "C:\\ProgramData\\ComposerSetup\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Qt\\6.9.1\\mingw_64\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Python312\\"
+        - "C:\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\YourUsername\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\MongoDB\\Server\\7.0\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\mongosh\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\JetBrains\\IntelliJ IDEA 2025.1.1.1\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Python\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\node_modules\\npm\\bin"
+        - "C:\\Users\\rverm\\.lmstudio\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Composer\\vendor\\bin"
+        - "C:\\Users\\rverm\\.dotnet\\tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Windsurf\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\Llvm\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/AutoInterviewingApp"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:8 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/Tools/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/130/Tools/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/130/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/130/DTS/Binn/"
+      - "C:/Program Files/HP/HP One Agent/"
+      - "C:/Program Files/MinGW/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Windows/"
+      - "C:/Program Files/Java/jdk-17/bin/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/build-tools/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/emulator/qemu/windows-x86_64/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platforms/"
+      - "C:/Program Files/Java/jdk-17/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/apache-maven-3.8.8/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Ampps/php/"
+      - "C:/ProgramData/ComposerSetup/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/PowerShell/7/"
+      - "C:/Qt/6.9.1/mingw_64/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/rverm/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Python312/"
+      - "C:/Python312/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/rverm/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/YourUsername/AppData/Roaming/npm/"
+      - "C:/Program Files/MongoDB/Server/7.0/bin/"
+      - "C:/Users/rverm/AppData/Local/Programs/mongosh/"
+      - "C:/Users/rverm/AppData/Local/JetBrains/IntelliJ IDEA 2025.1.1.1/bin/"
+      - "C:/Users/rverm/AppData/Roaming/Python/Python312/Scripts/"
+      - "C:/Users/rverm/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/rverm/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Program Files/nodejs/node_modules/npm/bin/"
+      - "C:/Users/rverm/.lmstudio/bin/"
+      - "C:/Users/rverm/AppData/Roaming/npm/"
+      - "C:/Users/rverm/AppData/Roaming/Composer/vendor/bin/"
+      - "C:/Users/rverm/.dotnet/tools/"
+      - "C:/Users/rverm/AppData/Local/Programs/Ollama/"
+      - "C:/Users/rverm/AppData/Local/Programs/Windsurf/bin/"
+      - "C:/Users/rverm/AppData/Local/Microsoft/WinGet/Packages/Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/Llvm/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/arm64/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/VC/vcpackages/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/Roslyn/mt"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/mt.com"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/mt.exe"
+      - "C:/Program Files (x86)/Microsoft SDKs/Windows/v10.0A/bin/NETFX 4.8 Tools/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/CommonExtensions/Microsoft/FSharp/Tools/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Team Tools/DiagnosticsHub/Collector/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/mt.com"
+    found: "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/mt.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Qt/6.9.1/msvc2022_64"
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\ARM64"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v10.0A\\bin\\NETFX 4.8 Tools\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\FSharp\\Tools"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Team Tools\\DiagnosticsHub\\Collector"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\WINDOWS\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\windows\\system32"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\130\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\DTS\\Binn\\"
+        - "C:\\Program Files\\HP\\HP One Agent"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Java\\jdk-17\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Ampps\\php"
+        - "C:\\ProgramData\\ComposerSetup\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Qt\\6.9.1\\mingw_64\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Python312\\"
+        - "C:\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\YourUsername\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\MongoDB\\Server\\7.0\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\mongosh\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\JetBrains\\IntelliJ IDEA 2025.1.1.1\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Python\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\node_modules\\npm\\bin"
+        - "C:\\Users\\rverm\\.lmstudio\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Composer\\vendor\\bin"
+        - "C:\\Users\\rverm\\.dotnet\\tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Windsurf\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\Llvm\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/AutoInterviewingApp"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-xenlgz"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-xenlgz"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-xenlgz'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c69fb.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 21-08-2025 05:25:32.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xenlgz\\cmTC_c69fb.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_c69fb.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xenlgz\\Debug\\".
+          Creating directory "cmTC_c69fb.dir\\Debug\\cmTC_c69fb.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_c69fb.dir\\Debug\\cmTC_c69fb.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_c69fb.dir\\Debug\\cmTC_c69fb.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_c69fb.dir\\Debug\\\\" /Fd"cmTC_c69fb.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_c69fb.dir\\Debug\\\\" /Fd"cmTC_c69fb.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xenlgz\\Debug\\cmTC_c69fb.exe" /INCREMENTAL /ILK:"cmTC_c69fb.dir\\Debug\\cmTC_c69fb.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-xenlgz/Debug/cmTC_c69fb.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-xenlgz/Debug/cmTC_c69fb.lib" /MACHINE:X64  /machine:x64 cmTC_c69fb.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_c69fb.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xenlgz\\Debug\\cmTC_c69fb.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_c69fb.dir\\Debug\\cmTC_c69fb.tlog\\unsuccessfulbuild".
+          Touching "cmTC_c69fb.dir\\Debug\\cmTC_c69fb.tlog\\cmTC_c69fb.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xenlgz\\cmTC_c69fb.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.49
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35213.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/Qt/6.9.1/msvc2022_64"
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\ARM64"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft SDKs\\Windows\\v10.0A\\bin\\NETFX 4.8 Tools\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\FSharp\\Tools"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Team Tools\\DiagnosticsHub\\Collector"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\WINDOWS\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\windows\\system32"
+        - "C:\\windows\\System32\\Wbem"
+        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\130\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\DTS\\Binn\\"
+        - "C:\\Program Files\\HP\\HP One Agent"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Java\\jdk-17\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Ampps\\php"
+        - "C:\\ProgramData\\ComposerSetup\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\PowerShell\\7\\"
+        - "C:\\Qt\\6.9.1\\mingw_64\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Python312\\"
+        - "C:\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\MinGW\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\YourUsername\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\MongoDB\\Server\\7.0\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\mongosh\\"
+        - "C:\\Users\\rverm\\AppData\\Local\\JetBrains\\IntelliJ IDEA 2025.1.1.1\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Python\\Python312\\Scripts"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\build-tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\platforms"
+        - "C:\\Users\\rverm\\AppData\\Local\\Android\\Sdk\\emulator\\qemu\\windows-x86_64"
+        - "C:\\Program Files\\Java\\jdk-17"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\apache-maven-3.8.8\\bin"
+        - "C:\\Program Files\\nodejs\\node_modules\\npm\\bin"
+        - "C:\\Users\\rverm\\.lmstudio\\bin"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\Users\\rverm\\AppData\\Roaming\\Composer\\vendor\\bin"
+        - "C:\\Users\\rverm\\.dotnet\\tools"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\rverm\\AppData\\Local\\Programs\\Windsurf\\bin"
+        - "C:\\Users\\rverm\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ninja-build.Ninja_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\Llvm\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/AutoInterviewingApp"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/AutoInterviewingApp"
+      ENV{INCLUDE}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\include"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\ATLMFC\\include"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Auxiliary\\VS\\include"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\NETFXSDK\\4.8\\include\\um"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: /DWIN32;/D_WINDOWS
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.14+a129329f1 for .NET Framework
+      Build started 21-08-2025 05:25:35.
+      
+      Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:01.59
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/rverm/Auto-interviewing/build/CMakeFiles/4.1.0/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-7xk1gb"
+      binary: "C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-7xk1gb"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-7xk1gb'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f8881.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 21-08-2025 05:25:37.
+        
+        Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7xk1gb\\cmTC_f8881.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_f8881.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7xk1gb\\Debug\\".
+          Creating directory "cmTC_f8881.dir\\Debug\\cmTC_f8881.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_f8881.dir\\Debug\\cmTC_f8881.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_f8881.dir\\Debug\\cmTC_f8881.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_f8881.dir\\Debug\\\\" /Fd"cmTC_f8881.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35213 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_f8881.dir\\Debug\\\\" /Fd"cmTC_f8881.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7xk1gb\\Debug\\cmTC_f8881.exe" /INCREMENTAL /ILK:"cmTC_f8881.dir\\Debug\\cmTC_f8881.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-7xk1gb/Debug/cmTC_f8881.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/rverm/Auto-interviewing/build/CMakeFiles/CMakeScratch/TryCompile-7xk1gb/Debug/cmTC_f8881.lib" /MACHINE:X64  /machine:x64 cmTC_f8881.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_f8881.vcxproj -> C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7xk1gb\\Debug\\cmTC_f8881.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_f8881.dir\\Debug\\cmTC_f8881.tlog\\unsuccessfulbuild".
+          Touching "cmTC_f8881.dir\\Debug\\cmTC_f8881.tlog\\cmTC_f8881.lastbuildstate".
+        Done Building Project "C:\\Users\\rverm\\Auto-interviewing\\build\\CMakeFiles\\CMakeScratch\\TryCompile-7xk1gb\\cmTC_f8881.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.50
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "llama.cpp/CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35213.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...

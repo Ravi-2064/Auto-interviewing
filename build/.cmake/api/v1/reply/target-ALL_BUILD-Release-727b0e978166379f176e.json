@@ -1,0 +1,42 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"llama.cpp/ggml/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "ggml-base::@94de48a0d5830e0c5d2f"
+		},
+		{
+			"id" : "ggml::@94de48a0d5830e0c5d2f"
+		},
+		{
+			"id" : "ggml-cpu::@94de48a0d5830e0c5d2f"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "ALL_BUILD::@aedaad4bd64a6f1fd262",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"paths" : 
+	{
+		"build" : "llama.cpp/ggml",
+		"source" : "llama.cpp/ggml"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

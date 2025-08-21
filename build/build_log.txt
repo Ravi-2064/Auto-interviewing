@@ -1,0 +1,126 @@
+MSBuild version 17.14.14+a129329f1 for .NET Framework
+Build started 22-07-2025 18:53:34.
+
+Project "C:\Users\rverm\Auto-interviewing\build\AutoInterviewingApp.sln" on node 1 (default targets).
+ValidateSolutionConfiguration:
+  Building solution configuration "Release|x64".
+ValidateProjects:
+  The project "INSTALL" is not selected for building in solution configuration "Release|x64".
+Project "C:\Users\rverm\Auto-interviewing\build\AutoInterviewingApp.sln" (1) is building "C:\Users\rverm\Auto-interviewing\build\ALL_BUILD.vcxproj.metaproj" (2) on node 1 (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\ALL_BUILD.vcxproj.metaproj" (2) is building "C:\Users\rverm\Auto-interviewing\build\ZERO_CHECK.vcxproj" (3) on node 1 (default targets).
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild".
+CustomBuild:
+  All outputs are up-to-date.
+FinalizeBuildStatus:
+  Deleting file "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\unsuccessfulbuild".
+  Touching "x64\Release\ZERO_CHECK\ZERO_CHECK.tlog\ZERO_CHECK.lastbuildstate".
+Done Building Project "C:\Users\rverm\Auto-interviewing\build\ZERO_CHECK.vcxproj" (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\ALL_BUILD.vcxproj.metaproj" (2) is building "C:\Users\rverm\Auto-interviewing\build\auto_interviewing_app.vcxproj.metaproj" (4) on node 1 (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\auto_interviewing_app.vcxproj.metaproj" (4) is building "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml.vcxproj.metaproj" (5) on node 1 (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml.vcxproj.metaproj" (5) is building "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-base.vcxproj.metaproj" (6) on node 1 (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-base.vcxproj.metaproj" (6) is building "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-base.vcxproj" (7) on node 1 (default targets).
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "ggml-base.dir\Release\ggml-base.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "ggml-base.dir\Release\ggml-base.tlog\unsuccessfulbuild".
+CustomBuild:
+  All outputs are up-to-date.
+ClCompile:
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+Lib:
+  All outputs are up-to-date.
+  ggml-base.vcxproj -> C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\Release\ggml-base.lib
+FinalizeBuildStatus:
+  Deleting file "ggml-base.dir\Release\ggml-base.tlog\unsuccessfulbuild".
+  Touching "ggml-base.dir\Release\ggml-base.tlog\ggml-base.lastbuildstate".
+Done Building Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-base.vcxproj" (default targets).
+Done Building Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-base.vcxproj.metaproj" (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml.vcxproj.metaproj" (5) is building "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-cpu.vcxproj.metaproj" (8) on node 1 (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-cpu.vcxproj.metaproj" (8) is building "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-cpu.vcxproj" (9) on node 1 (default targets).
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "ggml-cpu.dir\Release\ggml-cpu.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "ggml-cpu.dir\Release\ggml-cpu.tlog\unsuccessfulbuild".
+CustomBuild:
+  All outputs are up-to-date.
+ClCompile:
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+  All outputs are up-to-date.
+Lib:
+  All outputs are up-to-date.
+  ggml-cpu.vcxproj -> C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\Release\ggml-cpu.lib
+FinalizeBuildStatus:
+  Deleting file "ggml-cpu.dir\Release\ggml-cpu.tlog\unsuccessfulbuild".
+  Touching "ggml-cpu.dir\Release\ggml-cpu.tlog\ggml-cpu.lastbuildstate".
+Done Building Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-cpu.vcxproj" (default targets).
+Done Building Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml-cpu.vcxproj.metaproj" (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml.vcxproj.metaproj" (5) is building "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml.vcxproj" (10) on node 1 (default targets).
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Creating "ggml.dir\Release\ggml.tlog\unsuccessfulbuild" because "AlwaysCreate" was specified.
+  Touching "ggml.dir\Release\ggml.tlog\unsuccessfulbuild".
+CustomBuild:
+  All outputs are up-to-date.
+ClCompile:
+  All outputs are up-to-date.
+Lib:
+  All outputs are up-to-date.
+  ggml.vcxproj -> C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\Release\ggml.lib
+FinalizeBuildStatus:
+  Deleting file "ggml.dir\Release\ggml.tlog\unsuccessfulbuild".
+  Touching "ggml.dir\Release\ggml.tlog\ggml.lastbuildstate".
+Done Building Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml.vcxproj" (default targets).
+Done Building Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\ggml\src\ggml.vcxproj.metaproj" (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\auto_interviewing_app.vcxproj.metaproj" (4) is building "C:\Users\rverm\Auto-interviewing\build\llama.cpp\src\llama.vcxproj.metaproj" (11) on node 1 (default targets).
+Project "C:\Users\rverm\Auto-interviewing\build\llama.cpp\src\llama.vcxproj.metaproj" (11) is building "C:\Users\rverm\Auto-interviewing\build\llama.cpp\src\llama.vcxproj" (12) on node 1 (default targets).
+PrepareForBuild:
+  Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+InitializeBuildStatus:
+  Touching "llama.dir\Release\llama.tlog\unsuccessfulbuild".
+CustomBuild:
+  All outputs are up-to-date.
+ClCompile:
+  C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\CL.exe /c /I"C:\Users\rverm\Auto-interviewing\llama.cpp\src\." /I"C:\Users\rverm\Auto-interviewing\llama.cpp\src\..\include" /I"C:\Users\rverm\Auto-interviewing\llama.cpp\ggml\src\..\include" /nologo /W1 /WX- /diagnostics:column /O2 /Ob2 /D _MBCS /D WIN32 /D _WINDOWS /D NDEBUG /D _CRT_SECURE_NO_WARNINGS /D GGML_USE_CPU /D "CMAKE_INTDIR=\"Release\"" /EHsc /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /std:c++17 /Fo"llama.dir\Release\\" /Fd"C:\Users\rverm\Auto-interviewing\build\llama.cpp\src\Release\llama.pdb" /external:W1 /Gd /TP /errorReport:queue  /utf-8 /bigobj "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-adapter.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-arch.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-batch.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-chat.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-context.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-cparams.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-grammar.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-graph.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-hparams.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-impl.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-io.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-kv-cache-unified-iswa.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-kv-cache-unified.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-memory-hybrid.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-memory-recurrent.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-memory.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-mmap.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-model-loader.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-model-saver.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-model.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-quant.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-sampling.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-vocab.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\unicode-data.cpp" "C:\Users\rverm\Auto-interviewing\llama.cpp\src\unicode.cpp"
+  llama-adapter.cpp
+  llama-arch.cpp
+  llama-batch.cpp
+  llama-chat.cpp
+  llama-context.cpp
+  llama-cparams.cpp
+  llama-grammar.cpp
+  llama-graph.cpp
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\memory(3630,56): warning C4244: 'argument': conversion from 'const int64_t' to 'uint32_t', possible loss of data [C:\Users\rverm\Auto-interviewing\build\llama.cpp\src\llama.vcxproj]
+  (compiling source file '../../../llama.cpp/src/llama-graph.cpp')
+      C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\memory(3630,56):
+      the template instantiation context (the oldest one first) is
+          C:\Users\rverm\Auto-interviewing\llama.cpp\src\llama-graph.cpp(1029,21):
+          see reference to function template instantiation 'std::unique_ptr<llm_graph_input_out_ids,std::default_delete<llm_graph_input_out_ids>> std::make_unique<llm_graph_input_out_ids,const llama_hparams&,const llama_cparams&,const int64_t&,0>(const llama_hparams &,const llama_cparams &,const int64_t &)' being compiled
+  
+  llama-hparams.cpp
+  llama-impl.cpp
+  llama-io.cpp
+  llama-kv-cache-unified-iswa.cpp
+  llama-kv-cache-unified.cpp
+  llama-memory-hybrid.cpp
+  llama-memory-recurrent.cpp
+  llama-memory.cpp
+  llama-mmap.cpp
+  llama-model-loader.cpp
+  llama-model-saver.cpp
+  llama-model.cpp
+  Generating Code...

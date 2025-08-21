@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/rverm/Auto-interviewing/build_console/cmake_install.cmake",
+		"C:/Users/rverm/Auto-interviewing/build_console/llama.cpp/cmake_install.cmake",
+		"C:/Users/rverm/Auto-interviewing/build_console/llama.cpp/ggml/cmake_install.cmake",
+		"C:/Users/rverm/Auto-interviewing/build_console/llama.cpp/ggml/src/cmake_install.cmake",
+		"C:/Users/rverm/Auto-interviewing/build_console/llama.cpp/ggml/src/ggml-cpu/cmake_install.cmake",
+		"C:/Users/rverm/Auto-interviewing/build_console/llama.cpp/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
